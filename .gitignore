@@ -1,0 +1,25 @@
+# API keys — never commit these
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# Build script (not needed by end users)
+build_notebook.py
+
+models/

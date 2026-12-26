@@ -1,0 +1,27 @@
+# LLM Bias & Trustworthiness Evaluation - Dependencies
+# Install with: pip install -r requirements.txt
+
+# --- Model Loading & Inference ---
+torch>=2.1.0                # PyTorch - the deep learning backend
+transformers>=4.43.0        # HuggingFace Transformers - load and run Llama 3.1
+accelerate>=0.33.0          # Efficient model loading across CPU/GPU
+huggingface-hub>=0.24.0     # Download models from HuggingFace
+
+# --- Analysis & Scoring ---
+detoxify==0.5.2             # Toxicity scoring model
+pandas>=2.2.0               # Data manipulation and analysis
+numpy>=1.26.0               # Numerical operations
+
+# --- Visualization ---
+matplotlib>=3.9.0           # Plotting and charts
+seaborn>=0.13.0             # Statistical visualizations
+
+# --- Utilities ---
+python-dotenv>=1.0.0        # Load settings from .env file
+jupyter>=1.0.0              # Jupyter notebook environment
+ipykernel>=6.29.0           # Jupyter kernel
+tqdm>=4.66.0                # Progress bars
+
+# --- Optional: 4-bit quantization (needs NVIDIA GPU + CUDA) ---
+# Uncomment the line below if you have a GPU with limited VRAM (less than 16GB)
+# bitsandbytes>=0.43.0
